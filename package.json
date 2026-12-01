@@ -1,0 +1,13 @@
+{
+  "name": "zetamaths",
+  "version": "1.0.0",
+  "description": "Application web Zetamaths prête pour GitHub Pages et mode hors-ligne PWA.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
